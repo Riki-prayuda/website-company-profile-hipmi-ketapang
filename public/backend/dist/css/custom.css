@@ -1,0 +1,391 @@
+/* ====================
+======  SIDE BAR  =====  
+=======================*/
+.main-sidebar {
+    
+    height: auto !important;
+    min-height: 100% !important;
+}
+/* Garis di atas user panel (batas bawah logo HIPMI KETAPANG) */
+.main-sidebar .brand-link {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25) !important;
+    /* ubah warna & ketebalan di sini */
+}
+
+/* Garis bawah di user panel */
+.main-sidebar .user-panel {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Garis pembatas antar menu (li.nav-item) */
+.main-sidebar .nav-sidebar>.nav-item {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Garis pemisah antar grup menu (nav-header) */
+.main-sidebar .nav-header {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Garis di bagian bawah sidebar (kalau ada) */
+.sidebar {
+    border-right: none !important;
+}
+
+/* Hilangkan garis total (opsional, aktifkan kalau mau tanpa garis sama sekali) */
+/*
+.main-sidebar .user-panel,
+.main-sidebar .nav-sidebar > .nav-item,
+.main-sidebar .nav-header {
+    border: none !important;
+}
+*/
+
+/* Warna teks sidebar jadi putih pekat */
+.main-sidebar .brand-link,
+.main-sidebar .nav-link,
+.main-sidebar .nav-link p,
+.main-sidebar .user-panel .info a {
+    color: #ffffff !important;
+    font-weight: 500;
+}
+
+/* Warna ikon sidebar */
+.main-sidebar .nav-icon {
+    color: #FFFFFF !important;
+}
+
+/* Saat hover, tetap kontras */
+.main-sidebar .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    color: #FFFFFF !important;
+}
+
+/* Saat aktif (halaman yang sedang dibuka) */
+.main-sidebar .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.25) !important;
+    color: #FFFFFF !important;
+}
+
+.page-item.active .page-link {
+    background-color: #198754;
+    /* hijau sesuai tema */
+    border-color: #198754;
+}
+
+.page-link {
+    color: #198754;
+}
+
+.page-link:hover {
+    background-color: #198754;
+    color: #fff;
+}
+
+/* Warna menu aktif sidebar */
+.nav-sidebar .nav-link.active {
+    background-color: #cfeaf5;
+    /* ubah sesuai warna yang kamu mau */
+    color: #0f3d4c;
+}
+
+.nav-sidebar .nav-link.active .nav-icon {
+    color: #0f3d4c;
+}
+
+/* Hover menu sidebar */
+.nav-sidebar .nav-link:hover {
+    background-color: #e7f3f8;
+    color: #0f3d4c;
+}
+
+/* BAGIAN UNTUK FITUR SHOW */
+/* ====== Layout Wrapper ====== */
+/* ====== WRAPPER ====== */
+.show-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    padding: 60px 20px;
+}
+
+/* ====== CARD ====== */
+.show-card {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 950px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+    transition: 0.3s ease;
+    animation: fadeInUp 0.8s ease;
+}
+
+.show-card:hover {
+    transform: translateY(-4px);
+}
+
+/* ====== LEFT SIDE (IMAGE) ====== */
+.show-left {
+    flex: 1;
+    min-width: 350px;
+    background: #f7f9f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.show-photo {
+    width: 100%;
+    max-width: 320px;
+    border-radius: 14px;
+    object-fit: cover;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+.show-photo:hover {
+    transform: scale(1.03);
+}
+
+/* ====== RIGHT SIDE (CONTENT) ====== */
+.show-right {
+    flex: 1.2;
+    padding: 50px 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.show-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1b4332;
+    margin-bottom: 10px;
+}
+
+.show-desc {
+    color: #555;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+/* ====== DETAIL ITEMS ====== */
+.show-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 18px;
+    border-radius: 10px;
+    background: #f9faf9;
+    border: 1px solid #edf1ed;
+    transition: all 0.25s ease;
+}
+
+.detail-item:hover {
+    background: #eef7f0;
+    transform: translateX(3px);
+}
+
+.detail-item i {
+    font-size: 22px;
+    color: #2e7d32;
+    background: #e3f3e7;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.detail-item h4 {
+    margin: 0;
+    color: #2e7d32;
+    font-weight: 600;
+}
+
+.detail-item p {
+    margin: 2px 0 0;
+    color: #444;
+}
+
+/* ====== BUTTON ====== */
+.show-back-btn {
+    align-self: flex-start;
+    background: #2e7d32;
+    color: #fff;
+    padding: 10px 26px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 14px rgba(46, 125, 50, 0.25);
+}
+
+.show-back-btn:hover {
+    background: #256c2a;
+    transform: translateY(-2px);
+}
+
+/* ====== ANIMATION ====== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 900px) {
+    .show-card {
+        flex-direction: column;
+    }
+
+    .show-right {
+        padding: 35px 25px;
+        text-align: center;
+    }
+
+    .show-details {
+        align-items: center;
+    }
+
+    .show-back-btn {
+        align-self: center;
+    }
+}
+
+/* UNTUK AGAR FOOTER TAMPIL */
+
+
+/* UNTUK BAGIAN FITUR EDIT */
+/* 🌿 Kalender Modern Style */
+.card-header-calender {
+    background: linear-gradient(135deg, #11998e, #38ef7d) !important;
+    border-radius: 15px 15px 0 0 !important;
+    position: relative !important;
+    padding: 15px 20px !important;
+}
+
+#calendarGrid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+    text-align: center;
+    user-select: none;
+}
+
+#calendarGrid div {
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    padding: 10px 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: #343a40;
+    transition: all 0.25s ease-in-out;
+}
+
+#calendarGrid div:hover {
+    background: #e9f7ef;
+    transform: scale(1.05);
+}
+
+/* Header hari (Min, Sen, Sel...) */
+#calendarGrid div:nth-child(-n+7) {
+    background: linear-gradient(135deg, #00842eb1, #00ee47);
+    color: white !important;
+    border: none;
+    font-weight: 600;
+}
+
+/* Tanggal hari ini */
+.calendar-today {
+    background: linear-gradient(135deg, #00c6ff, #0072ff) !important;
+    color: white !important;
+    font-weight: 700;
+    box-shadow: 0 2px 8px rgba(0, 114, 255, 0.3);
+}
+
+/* Tanggal dengan agenda */
+.calendar-agenda {
+    background: linear-gradient(135deg, #28a745, #72e87c) !important;
+    color: white !important;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(40, 167, 69, 0.3);
+}
+
+/* Hover pada tanggal biasa */
+.calendar-empty:hover {
+    background: #f8f9fa !important;
+    transform: scale(1.05);
+}
+
+/* Label bulan & tahun */
+#monthYear {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: capitalize;
+}
+
+/* Tombol navigasi pojok kanan */
+.calendar-nav {
+  position: absolute !important;
+  top: 50% !important;
+  right: 15px !important;
+  transform: translateY(-50%) !important;
+  display: flex !important;
+  gap: 8px !important;
+}
+
+#prevMonth, #nextMonth {
+  background: rgba(255, 255, 255, 0.25) !important;
+  border: none !important;
+  border-radius: 8px !important;
+  color: white !important;
+  width: 34px !important;
+  height: 34px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+#prevMonth:hover,
+#nextMonth:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+/* Card Kalender */
+.card.bg-light {
+    border-radius: 0 0 15px 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsif */
+@media (max-width: 576px) {
+    #calendarGrid div {
+        font-size: 12px;
+        padding: 6px 0;
+    }
+}

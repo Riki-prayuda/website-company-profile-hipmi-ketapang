@@ -1,0 +1,1402 @@
+/* === HIPMI FOOTER  === */
+.team-block .image {
+    width: 100%;
+    height: 350px;          
+    overflow: hidden;
+}
+
+.team-block .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;      
+}
+
+.hipmi-footer {
+  background: #111;
+  color: #ccc;
+  font-family: "Poppins", sans-serif;
+  padding-top: 100px;
+  position: relative;
+}
+
+.hipmi-container {
+  width: 90%;
+  max-width: 1200 px;
+  margin: 0 auto;
+}
+
+.hipmi-footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.hipmi-footer-col {
+  flex: 1 1 250px;
+  min-width: 250px;
+}
+
+.hipmi-footer-about p {
+  margin: 5px 0;
+  color: #aaa;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.hipmi-footer-logo {
+  width: 130px;
+  margin-bottom: 20px;
+}
+
+/* Judul kolom */
+.hipmi-footer-links h3,
+.hipmi-footer-contact h3 {
+  color: #b7ffcf;
+
+  margin-bottom: 15px;
+  letter-spacing: 0.5px;
+
+}
+
+/* List umum */
+.hipmi-footer-links ul,
+.hipmi-footer-contact ul {
+  list-style: none;
+  padding: 0;
+}
+
+.hipmi-footer-links ul li,
+.hipmi-footer-contact ul li {
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+/* Link */
+.hipmi-footer-links a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.hipmi-footer-links a:hover {
+  color: #1db954;
+  transform: translateX(4px);
+}
+
+/* Ikon kontak */
+.hipmi-footer-contact i {
+  color: #fbfffc;
+  margin-right: 8px;
+  font-size: 18px;
+}
+
+/* === Bottom === */
+.hipmi-footer-bottom {
+  background: #0a0a0a;
+  border-top: 1px solid #1c1c1c;
+  padding: 25px 0;
+  margin-top: 60px;
+}
+
+.hipmi-footer-bottom-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Sosial Media */
+.hipmi-footer-social a {
+  color: #ccc;
+  margin-right: 14px;
+  font-size: 20px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.hipmi-footer-social a:hover {
+  color: #1fa34a;
+  /* hijau saat hover */
+  transform: scale(1.15);
+}
+
+/* Copyright */
+.hipmi-footer-copy {
+  color: #888;
+  font-size: 15px;
+  text-align: right;
+  letter-spacing: 0.3px;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .hipmi-footer-row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hipmi-footer-col {
+    margin-bottom: 40px;
+  }
+
+  .hipmi-footer-logo {
+    width: 120px;
+  }
+
+  .hipmi-footer-bottom-row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hipmi-footer-copy {
+    text-align: center;
+    margin-top: 10px;
+  }
+}
+
+/* struktur organisasi di halaman home */
+.team-member-container {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 10px;
+  position: relative;
+}
+
+.team-member-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.team-member-container:hover img {
+  transform: scale(1.05);
+}
+
+.member-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  padding: 10px;
+  text-align: center;
+}
+
+.team-member-container:hover .member-caption {
+  opacity: 1;
+}
+
+/* Berita di halaman home */
+.owl-carousel .item {
+  display: flex !important;
+  height: 100% !important;
+}
+
+.post {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  background: #fff !important;
+  border: 1px solid #eee !important;
+  border-radius: 10px !important;
+  overflow: hidden !important;
+  transition: all 0.3s ease !important;
+  height: 100% !important;
+}
+
+.post-img {
+  width: 100% !important;
+  height: 300px !important;
+  overflow: hidden !important;
+}
+
+.post-img img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+}
+
+.post-info {
+  padding: 15px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  flex-grow: 1 !important;
+  justify-content: space-between !important;
+}
+
+.post-info h3 {
+  font-size: 18px !important;
+  min-height: 48px !important;
+  margin-bottom: 8px !important;
+}
+
+.post-info p {
+  font-size: 14px !important;
+  color: #555 !important;
+  min-height: 60px !important;
+  flex-grow: 1 !important;
+}
+
+.readmore {
+  margin-top: auto !important;
+  color: #007bff !important;
+  font-weight: 600 !important;
+}
+
+.blog-standard-detail {
+  color: #000000;
+  /* Warna teks abu-abu */
+  font-size: 20px;
+  /* Ukuran teks */
+  line-height: 1.8;
+  /* Jarak antar baris */
+  text-align: justify;
+  /* Rata kiri dan kanan */
+  text-justify: inter-word;
+  /* Menjaga jarak antar kata */
+}
+
+/* Untuk semua paragraf di dalam isi berita */
+.blog-standard p {
+  margin-bottom: 15px;
+  /* Jarak antar paragraf */
+}
+
+
+.blog-standard blockquote p {
+  font-size: 17px;
+  font-style: italic;
+}
+
+.detail-berita-img {
+  width: 100%;
+  height: 100%;
+  /* bisa kamu ubah sesuai kebutuhan */
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.detail-berita-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* pagination custom */
+.pagination .page-item.active .page-link {
+  background-color: #004D40;
+  /* warna aktif (hijau HIPMI) */
+  border-color: #004D40;
+  color: #fff;
+}
+
+.pagination .page-link {
+  color: #004D40;
+  /* warna teks default */
+  border-radius: 6px;
+}
+
+.pagination .page-link:hover {
+  background-color: #00695C;
+  /* warna hover */
+  color: white;
+}
+
+/* tombol kembali ke atas */
+#back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #004D40;
+  /* Warna latar (hijau HIPMI) */
+  color: white;
+  /* Warna panah (tanda ↑) */
+  width: 45px;
+  /* Bikin tombol kotak */
+  height: 45px;
+  border-radius: 50%;
+  font-size: 20px;
+  display: flex;
+  /* Ini kuncinya biar panah pas di tengah */
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  transition: all 0.3s ease-in-out;
+  display: none;
+  /* disembunyikan dulu, muncul pas discroll */
+}
+
+/* Saat dihover */
+#back-to-top:hover {
+  background-color: #00695C;
+  color: #fff;
+}
+
+/* Warna default link di footer */
+.widget.widget-links a {
+  color: #ffffff !important;
+  /* warna putih */
+  text-decoration: none !important;
+  transition: color 0.3s ease;
+}
+
+/* Warna saat hover */
+.widget.widget-links a:hover {
+  color: #009688 !important;
+  /* hijau toska HIPMI */
+  text-decoration: underline;
+  /* opsional */
+}
+
+.navbar-nav>li>a:hover {
+  color: #009688 !important;
+}
+
+/* 🌿 Warna default teks dropdown */
+.navbar-nav .dropdown-menu li a {
+  color: #000 !important;
+  /* hitam (biar kontras di background putih) */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/* 🌿 Warna teks saat hover */
+.navbar-nav .dropdown-menu li a:hover {
+  color: #004D40 !important;
+  /* hijau tua HIPMI */
+  background-color: transparent !important;
+  /* biar tidak ada warna latar */
+}
+
+/* gambar di galeri halaman home */
+.portfolio img {
+  width: 100%;
+  /* memenuhi lebar container li */
+  height: 250px;
+  /* tinggi tetap */
+  object-fit: cover;
+  /* memotong gambar agar proporsinya tetap terjaga */
+  display: block;
+}
+
+/* ==== Tampilan baru halaman /berita ==== */
+
+.page-berita-post {
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 30px;
+}
+
+.page-berita-post:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.page-berita-img {
+  position: relative;
+  height: 230px;
+  overflow: hidden;
+}
+
+.page-berita-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.page-berita-post:hover .page-berita-img img {
+  transform: scale(1.05);
+}
+
+/* Bagian atas info (judul & tanggal) */
+.page-berita-info {
+  background: #fff;
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.page-berita-info h6 {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 6px;
+  text-transform: capitalize;
+}
+
+.page-berita-info h3 a {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111;
+  text-decoration: none;
+  line-height: 1.3;
+}
+
+.page-berita-info h3 a:hover {
+  color: #007bff;
+}
+
+/* Bagian bawah (teks isi singkat & link) */
+.page-berita-info-bottom {
+  background: #111;
+  color: #eee;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 160px;
+}
+
+.page-berita-info-bottom h3 {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+.page-berita-info-bottom h6 {
+  color: #00eeff;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.jam-agenda {
+  color: #039e00 !important;
+  /* contoh merah terang */
+  font-size: 13px !important;
+  /* ukuran berbeda */
+}
+
+.tanggal-agenda-info {
+  color: #19d5ff !important;
+  /* contoh merah terang */
+  font-size: 13px !important;
+  /* ukuran berbeda */
+}
+
+.lokasi-agenda-info {
+  color: #ffffff !important;
+  /* contoh merah terang */
+  font-size: 13px !important;
+  /* ukuran berbeda */
+}
+
+
+.page-berita-info-bottom p {
+  color: #ccc;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.page-berita-readmore {
+  color: #007bff;
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+.page-berita-readmore:hover {
+  text-decoration: underline;
+}
+
+/* foto galeri pop up saat diklik pembuka */
+/* Pastikan parent portfolio relatif */
+.portfolio {
+  position: relative;
+  overflow: hidden;
+  /* supaya overlay tidak keluar gambar */
+}
+
+/* Gambar tetap di bawah overlay */
+.portfolio img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.3s ease;
+  position: relative;
+  z-index: 1;
+  /* di bawah overlay */
+}
+
+/* Efek zoom gambar saat hover */
+.portfolio:hover img {
+  transform: scale(1.05);
+}
+
+/* Overlay menutupi seluruh gambar */
+.portfolio-description {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  /* semi transparan */
+  color: #fff;
+  /* teks putih */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  /* klik tetap ke <a> Lightbox */
+  z-index: 10;
+  /* di atas gambar */
+}
+
+/* Pastikan heading dan paragraph overlay tetap putih */
+.portfolio-description h3,
+.portfolio-description p {
+  color: #fff !important;
+  margin: 0;
+}
+
+/* Tampilkan overlay saat hover */
+.portfolio:hover .portfolio-description {
+  opacity: 1;
+}
+
+/* Pastikan link Lightbox tetap di atas overlay agar klik tetap berfungsi */
+.portfolio a[data-lightbox] {
+  position: relative;
+  z-index: 11;
+  display: block;
+}
+
+/* foto galeri pop up saat diklik penuutp */
+
+
+/* =====================================================
+   HALAMAN SEJARAH HIPMI
+   ===================================================== */
+.hipmi-history-section {
+  padding: 60px 0;
+  background: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+.hipmi-history-title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #333;
+}
+
+.hipmi-history-wrapper {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  position: relative;
+  border-left: 3px solid #c7d2e0;
+  padding-left: 40px;
+}
+
+/* Garis timeline bulat */
+.hipmi-history-item {
+  position: relative;
+  margin-bottom: 50px;
+}
+
+.hipmi-history-item::before {
+  content: "";
+  position: absolute;
+  left: -12px;
+  top: 5px;
+  width: 18px;
+  height: 18px;
+  background: #fff;
+  border: 3px solid #cfc807;
+  border-radius: 50%;
+}
+
+.hipmi-history-year {
+  background: #00815f;
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 20px;
+  font-weight: 600;
+  border-radius: 6px;
+  color: #ffffff;
+  margin-bottom: 10px;
+
+}
+
+.hipmi-history-content {
+  background: #eef2f8;
+  padding: 20px 25px;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+.hipmi-history-content h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hipmi-history-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+  .hipmi-history-wrapper {
+    padding-left: 20px;
+    border-left: 2px solid #c7d2e0;
+  }
+
+  .hipmi-history-year {
+    font-size: 18px;
+  }
+
+  .hipmi-history-content h3 {
+    font-size: 20px;
+  }
+}
+
+/* === HIPMI FOUNDER SECTION (GREEN GOLD PREMIUM) === */
+.hipmi-founder-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #064e40, #0a5f4e, #0b4338);
+  font-family: "Poppins", sans-serif;
+}
+
+.hipmi-founder-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Title */
+.hipmi-founder-title {
+  text-align: center;
+  font-size: 40px;
+  font-weight: 700;
+  color: #F2D27C;
+  /* Gold */
+  margin-bottom: 60px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Grid */
+.hipmi-founder-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 35px;
+}
+
+/* Cards */
+.hipmi-founder-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 30px 25px;
+  border: 1px solid rgba(242, 210, 124, 0.25);
+  backdrop-filter: blur(10px);
+  transition: .3s ease;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.hipmi-founder-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+}
+
+/* Avatar Thumbnail */
+.hipmi-founder-thumb {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* If photo exists (future-proof) */
+.hipmi-founder-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Avatar WITHOUT photo (initials style) */
+.hipmi-founder-thumb.no-photo {
+  background: linear-gradient(135deg, #0f7d65, #0e5f49);
+  border: 2px solid rgba(242, 210, 124, 0.5);
+}
+
+.hipmi-founder-initial {
+  font-size: 32px;
+  font-weight: 700;
+  color: #F2D27C;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Name */
+.hipmi-founder-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+/* Role */
+.hipmi-founder-role {
+  color: #F2D27C;
+  font-size: 15px;
+  text-align: center;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+/* Description */
+.hipmi-founder-desc {
+  color: #e8fff6;
+  font-size: 16px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hipmi-founder-title {
+    font-size: 32px;
+  }
+
+  .hipmi-founder-card {
+    padding: 25px 20px;
+  }
+
+  .hipmi-founder-initial {
+    font-size: 28px;
+  }
+}
+
+/* =============================
+==========HALAMAN TENTANG=======
+================================*/
+/* === ABOUT + VIDEO SECTION === */
+.hipmi-about-video-section {
+  padding: 60px 0;
+  background: #ffffff;
+  /* putih */
+}
+
+.hipmi-about-video-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Kiri */
+.hipmi-about-video-text {
+  flex: 1;
+  color: #222;
+  /* teks hitam */
+}
+
+.hipmi-about-video-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #0d4d3b;
+  /* hijau gelap elegan, tidak dengan background */
+}
+
+.hipmi-about-video-text p {
+  line-height: 1.7;
+  font-size: 18px;
+  color: #000000;
+  /* hitam pekat */
+  text-align: justify;
+  /* rata kanan kiri */
+
+}
+
+
+/* Kanan (Video) */
+.hipmi-about-video-frame {
+  flex: 1;
+}
+
+.hipmi-about-video-frame iframe {
+  width: 100%;
+  height: 320px;
+  border-radius: 12px;
+  background: #ffffff;
+  /* putih bersih */
+  border: 2px solid #e6e6e6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hipmi-about-video-title {
+    text-align: center;
+  }
+
+  .hipmi-about-video-text p {
+    text-align: center;
+  }
+
+  .hipmi-about-video-frame iframe {
+    height: 250px;
+  }
+}
+@media (max-width: 768px) {
+  .hipmi-about-video-container {
+    flex-direction: column; /* video di atas, teks di bawah */
+  }
+
+  .hipmi-about-video-frame {
+    order: -1; /* naikkan video ke atas */
+  }
+
+  .hipmi-about-video-title {
+    text-align: center;
+  }
+
+  .hipmi-about-video-text p {
+    text-align: justify;
+  }
+
+  .hipmi-about-video-frame iframe {
+    height: 250px;
+  }
+}
+
+
+/* =====================================================
+   HALAMAN VISI & MISI HIPMI – 
+   ===================================================== */
+
+.hipmi-vision-section {
+  padding: 90px 0;
+  background: linear-gradient(140deg, #022923, #065447, #0A7760);
+  background-size: 200% 200%;
+  animation: premiumGradient 12s ease infinite;
+}
+
+@keyframes premiumGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Container */
+.hipmi-vision-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Title */
+.hipmi-vision-title {
+  text-align: center;
+  font-size: 40px;
+  font-weight: 700;
+  color: #F2D27C;
+  /* Elegant Gold */
+  margin-bottom: 55px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+/* Wrapper */
+.hipmi-vision-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 35px;
+  justify-content: center;
+}
+
+/* === Modern Premium Glass Card === */
+.hipmi-vision-card {
+  position: relative;
+  width: 100%;
+  max-width: 470px;
+  padding: 38px 42px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.10);
+  backdrop-filter: blur(16px);
+  border: 1.3px solid rgba(242, 210, 124, 0.35);
+  color: #eefaf2;
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.28);
+  transition: all .3s ease;
+}
+
+.hipmi-vision-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35);
+  border-color: rgba(242, 210, 124, 0.55);
+}
+
+/* Accent Gold Line */
+.hipmi-vision-line {
+  width: 75px;
+  height: 5px;
+  background: linear-gradient(to right, #F2D27C, #f7e7b3);
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+/* Title */
+.hipmi-vision-card h3 {
+  font-size: 27px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #F2D27C;
+}
+
+/* Text */
+.hipmi-vision-card p,
+.hipmi-vision-card li {
+  font-size: 17px;
+  line-height: 1.75;
+  color: #ffffff;
+}
+
+/* List */
+.hipmi-vision-card ul {
+  padding-left: 22px;
+  margin: 0;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+  .hipmi-vision-card {
+    max-width: 100%;
+    padding: 28px 24px;
+  }
+
+  .hipmi-vision-title {
+    font-size: 32px;
+  }
+}
+/* =====================================================
+   HIPMI HALAMAN UMKM
+   ===================================================== */
+.hipmi-umkm-section {
+    padding: 70px 0;
+    background: #ffffff;
+}
+
+.hipmi-umkm-container {
+    width: 90%;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.hipmi-umkm-title {
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    color: #0d4d3b;
+    margin-bottom: 20px;
+}
+
+.hipmi-umkm-intro {
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+    margin-bottom: 50px;
+    line-height: 1.7;
+    color: #333;
+    font-size: 17px;
+}
+
+.hipmi-umkm-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+
+    /* supaya baris terakhir kalau cuma 1/2 item → center */
+     justify-content: center;
+}
+
+.hipmi-umkm-item {
+    background: #ffffff;
+    border: 2px solid #e3f1ec;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: 0.3s;
+    width: 100%;
+}
+
+.hipmi-umkm-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+    border-color: #0d4d3b;
+}
+
+.hipmi-umkm-item h3 {
+    margin-bottom: 15px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #0d4d3b;
+}
+
+.hipmi-umkm-item p {
+    line-height: 1.65;
+    color: #333;
+    text-align: justify;
+    font-size: 15px;
+}
+
+/* Responsive */
+@media(max-width: 992px) {
+    .hipmi-umkm-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .hipmi-umkm-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* =====================================================
+   HALAMAN LAGU HIPMI
+   ===================================================== */
+.hipmi-song-section {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #ffffff, #f5fafa);
+}
+
+/* =============================
+   WRAPPER
+============================= */
+.hipmi-song-container {
+    width: 88%;
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* =============================
+   ITEM
+============================= */
+.hipmi-song-item {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 40px;
+    border-radius: 25px;
+
+    /* GLASS EFFECT */
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(18px);
+
+    /* border gradient tipis */
+    border: 1px solid rgba(13, 77, 59, 0.18);
+
+    /* SHADOW SOFT */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+
+    transition: 0.35s ease;
+}
+
+.hipmi-song-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 55px rgba(0,0,0,0.10);
+}
+
+/* REVERSE LAYOUT */
+.hipmi-song-item.reverse {
+    flex-direction: row-reverse;
+}
+
+/* =============================
+   VIDEO STYLE
+============================= */
+.hipmi-song-video iframe {
+    width: 100%;
+    max-width: 520px;
+    height: 300px;
+    border-radius: 18px;
+
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.18);
+    border: 2px solid rgba(13, 77, 59, 0.25);
+
+    transition: 0.3s ease;
+}
+
+.hipmi-song-video iframe:hover {
+    transform: scale(1.02);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.22);
+}
+
+/* =============================
+   TEXT STYLE
+============================= */
+.hipmi-song-text h2 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #0d4d3b;
+
+    margin-bottom: 18px;
+    letter-spacing: 0.5px;
+    position: relative;
+}
+
+.hipmi-song-text h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 60px;
+    height: 4px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, #0d4d3b, #27a883);
+}
+
+.hipmi-song-text p {
+    margin-top: 18px;
+    line-height: 1.75;
+    font-size: 16.5px;
+    color: #333;
+    max-width: 620px;
+    text-align: justify;
+}
+
+/* =============================
+   RESPONSIVE
+============================= */
+@media (max-width: 1024px) {
+    .hipmi-song-item,
+    .hipmi-song-item.reverse {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px;
+    }
+
+    .hipmi-song-text h2::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+@media (max-width: 600px) {
+    .hipmi-song-video iframe {
+        height: 230px;
+    }
+}
+/* ==================================================
+=============HALAMAN KONTAK HIPMI====================
+===================================================== */
+
+.hipmi-kontak-section {
+    padding: 70px 0;
+    background: #ffffff;
+}
+
+.hipmi-kontak-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+.hipmi-kontak-header h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #0d4d3b;
+    margin-bottom: 12px;
+}
+
+.hipmi-kontak-header p {
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 50px;
+}
+
+.hipmi-kontak-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.hipmi-kontak-card {
+    background: #f8fefb;
+    border: 1px solid #d6eee4;
+    padding: 35px 25px;
+    border-radius: 16px;
+    transition: 0.25s ease;
+    cursor: default;
+}
+
+.hipmi-kontak-card:hover {
+    transform: translateY(-8px);
+    background: #e9f7f1;
+    border-color: #0d4d3b;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.08);
+}
+
+.hipmi-icon-wrap {
+    width: 70px;
+    height: 70px;
+    border-radius: 14px;
+    background: #0d4d3b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    margin-bottom: 18px;
+    transition: 0.3s;
+}
+
+.hipmi-icon-wrap i {
+    font-size: 30px;
+    color: #fff;
+}
+
+.hipmi-wa {
+    background: #25d366;
+}
+
+.hipmi-kontak-card:hover .hipmi-icon-wrap {
+    transform: scale(1.1);
+}
+
+.hipmi-kontak-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+
+/* RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #ffffff;
+}
+
+/* SECTION */
+.org-section {
+  padding: 80px 40px;
+}
+
+/* GRID */
+.org-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+}
+
+/* CARD */
+.org-card {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #f4f4f4;
+  cursor: pointer;
+}
+
+/* BACKGROUND EMAS */
+.org-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    #b78d2f 0%,
+    #f7e7a4 45%,
+    #a77c1c 100%
+  );
+  transform: translateY(100%);
+  transition: transform 0.6s ease;
+  z-index: 0;
+}
+
+/* HOVER FULL */
+.org-card:hover::before {
+  transform: translateY(0);
+}
+
+/* FOTO */
+.org-photo {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+}
+
+.org-photo img {
+  width: 100%;
+  border-radius: 14px;
+  display: block;
+}
+
+/* INFO */
+.org-info {
+  position: relative;
+  z-index: 2;
+  padding: 20px 25px 30px;
+  color: #000;
+  transition: color 0.4s ease;
+}
+
+.org-info h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.org-info p {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+/* TEKS KONTRAS */
+.org-card:hover .org-info {
+  color: #000;
+}

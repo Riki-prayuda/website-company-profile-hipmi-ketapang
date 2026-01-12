@@ -1,0 +1,1 @@
+  <a href="{{ url("$url") }}" class="btn btn-success float-right elevation-1"><span class="fa fa-plus-circle" aria-hidden="true"> </span>  Tambah Data</a>
