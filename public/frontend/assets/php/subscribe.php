@@ -7,9 +7,9 @@ function isEmail($email) {
 
 if($_POST) {
 
-    $mailchimp_api_key = 'ed0a0f82434326c6c139446ae25a0b62-us9'; // enter your MailChimp API Key
+    $mailchimp_api_key = ''; // enter your MailChimp API Key
     // ****
-    $mailchimp_list_id = 'd36bcdc926'; // enter your MailChimp List ID
+    $mailchimp_list_id = ''; // enter your MailChimp List ID
     // ****
 
     $subscriber_email = addslashes(trim($_POST['email']));
